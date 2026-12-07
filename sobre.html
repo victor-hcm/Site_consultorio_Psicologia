@@ -7,26 +7,40 @@
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
     <link rel="stylesheet" href="css/style.css">
-    <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <div class="black-friday-bar">
-        <i class="fa-solid fa-tag"></i> <strong>Especial Mês de Cuidado:</strong> Condições especiais para novos acompanhamentos.
+    <!-- Barra superior com ícone protegido contra encolhimento -->
+    <div class="black-friday-bar d-flex align-items-center justify-content-center gap-2 flex-wrap">
+        <i class="fa-solid fa-tag flex-shrink-0"></i>
+        <span><strong>Especial Mês de Cuidado:</strong> Condições especiais para novos acompanhamentos.</span>
     </div>
-    <nav class="navbar navbar-expand-lg fixed-top">
+
+    <!-- Navbar responsiva com botão hambúrguer no mobile -->
+    <nav class="navbar navbar-expand-lg navbar-dark fixed-top">
         <div class="container">
-            <a class="navbar-brand" href="index.html"><i class="fa-solid fa-brain"></i> Espaço MeD + Vida</a>
-            <div class="collapse navbar-collapse show">
-                <ul class="navbar-nav ms-auto align-items-center">
+            <a class="navbar-brand d-inline-flex align-items-center gap-2" href="index.html">
+                <i class="fa-solid fa-brain flex-shrink-0"></i>
+                <span>Espaço MeD + Vida</span>
+            </a>
+
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Alternar navegação">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto align-items-lg-center gap-2 gap-lg-0 mt-3 mt-lg-0">
                     <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
                     <li class="nav-item"><a class="nav-link active" href="sobre.html">Sobre</a></li>
                     <li class="nav-item"><a class="nav-link" href="servicos.html">Serviços</a></li>
                     <li class="nav-item"><a class="nav-link" href="contato.html">Contato</a></li>
-                    <li class="nav-item ms-lg-3"><a class="btn btn-light text-primary fw-bold" href="agendamento.html">Agendar Consulta</a></li>
+                    <li class="nav-item ms-lg-3">
+                        <a class="btn btn-light text-primary fw-bold" href="agendamento.html">Agendar Consulta</a>
+                    </li>
                 </ul>
             </div>
         </div>
     </nav>
+
     <main class="container my-5 pt-5">
         <div class="row align-items-center py-4">
             <div class="col-lg-5 mb-4 mb-lg-0 text-center">
@@ -40,21 +54,34 @@
                 <h2 class="text-primary fw-bold mb-3">Conheça nossa Abordagem e Missão</h2>
                 <p class="lead">O <strong>Espaço MeD + Vida</strong> nasceu do propósito de oferecer um ambiente humanizado, ético e seguro para o desenvolvimento emocional e a promoção da saúde mental.</p>
                 <p>Com formação sólida e atuação pautada na Terapia Cognitivo-Comportamental (TCC) e psicologia humanista, o foco do atendimento é acolher a individualidade de cada paciente, construindo juntos ferramentas para o enfrentamento dos desafios diários.</p>
+                
                 <h5 class="mt-4 text-primary">Missão, Visão e Valores</h5>
+                <!-- Lista ajustada com d-flex para os ícones não deformarem em telas pequenas -->
                 <ul class="list-unstyled">
-                    <li><i class="fa-solid fa-check text-success me-2"></i><strong>Missão:</strong> Proporcionar escuta qualificada e suporte psicológico ético.</li>
-                    <li><i class="fa-solid fa-check text-success me-2"></i><strong>Visão:</strong> Ser referência em acolhimento e excelência em saúde mental.</li>
-                    <li><i class="fa-solid fa-check text-success me-2"></i><strong>Valores:</strong> Sigilo, empatia, respeito à diversidade e responsabilidade ética.</li>
+                    <li class="d-flex align-items-start mb-2">
+                        <i class="fa-solid fa-check text-success me-2 mt-1 flex-shrink-0"></i>
+                        <span><strong>Missão:</strong> Proporcionar escuta qualificada e suporte psicológico ético.</span>
+                    </li>
+                    <li class="d-flex align-items-start mb-2">
+                        <i class="fa-solid fa-check text-success me-2 mt-1 flex-shrink-0"></i>
+                        <span><strong>Visão:</strong> Ser referência em acolhimento e excelência em saúde mental.</span>
+                    </li>
+                    <li class="d-flex align-items-start mb-2">
+                        <i class="fa-solid fa-check text-success me-2 mt-1 flex-shrink-0"></i>
+                        <span><strong>Valores:</strong> Sigilo, empatia, respeito à diversidade e responsabilidade ética.</span>
+                    </li>
                 </ul>
             </div>
         </div>
     </main>
+
     <footer class="text-white">
         <div class="container text-center">
-            <p class="small">Dra. Camila Mendes – CRP 06/12345 | Atendimento não substitui urgências. CVV: 188 / SAMU: 192</p>
-              <p class="small"> </p>E-mail Profissional: contato@espacomedvida.com.br  | Telefone / WhatsApp: (11) 98765-4321
+            <p class="small mb-1">Dra. Camila Mendes – CRP 06/12345 | Atendimento não substitui urgências. CVV: 188 / SAMU: 192</p>
+            <p class="small mb-0">E-mail Profissional: contato@espacomedvida.com.br | Telefone / WhatsApp: (11) 98765-4321</p>
         </div>
     </footer>
+
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
     <script src="js/main.js"></script>
 </body>
