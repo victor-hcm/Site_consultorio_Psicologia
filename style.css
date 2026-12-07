@@ -91,3 +91,45 @@ footer {
 footer hr {
     border-color: rgba(255, 255, 255, 0.2);
 }
+/* Responsividade e alinhamento dos ícones */
+.navbar-brand {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    font-size: clamp(1rem, 2.5vw, 1.25rem);
+}
+
+.navbar-brand i {
+    font-size: clamp(1.1rem, 3vw, 1.4rem);
+    flex-shrink: 0;
+}
+
+.black-friday-bar {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 6px;
+    flex-wrap: wrap;
+}
+
+.black-friday-bar i,
+ul.list-unstyled i {
+    flex-shrink: 0;
+}
+
+/* Ajustes para celular */
+@media (max-width: 768px) {
+    .black-friday-bar {
+        font-size: 0.78rem;
+        padding: 6px 10px;
+    }
+
+    /* Aumenta o respiro da navbar caso a barra superior quebre em 2 linhas */
+    .navbar {
+        top: 48px;
+    }
+
+    body {
+        padding-top: 65px;
+    }
+}
